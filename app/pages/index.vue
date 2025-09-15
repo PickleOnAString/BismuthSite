@@ -30,6 +30,10 @@
     gap: 50px;
   }
 
+  .container + .container {
+    margin-top: 10px;
+  }
+
   .bismuth-image {
     width: 450px;
     height: 450px;
@@ -72,13 +76,24 @@
       <div class="bismuth-text">
         <h2>Bismuth paper. Spice up your desktop.</h2>
         <p>Create stunning desktop wallpapers from a single URL.</p>
-        <p>BP supports any URL, uses Swift and WebKit to render the content, making it fast and unapologetically Apple.</p>
         <p>BP lives in the menu bar, it will never get in your way.</p>
         <div class="bismuth-grow"/>
         <a href="/download#bismuth-paper">
           <button class="bismuth-button">Download</button>
         </a>
       </div>
+    </div>
+    <div class="container">
+      <div class="bismuth-text bismuth-grow">
+        <h2>Bismuth Icon. Theme your icons.</h2>
+        <p>Effortlessly apply icons your applications.</p>
+        <p>Includes extra utils for padding Icon Composer exports.</p>
+        <div class="bismuth-grow"/>
+        <a href="/download#bismuth-icon">
+          <button class="bismuth-button">Download</button>
+        </a>
+      </div>
+      <img src="/bismuth_icon.png" alt="Bismuth" class="bismuth-image">
     </div>
   </div>
 </template>

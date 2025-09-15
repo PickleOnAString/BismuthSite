@@ -18,7 +18,14 @@
     <div class="paddless container" id="bismuth-paper">
       <h2>Bismuth Paper latest version</h2>
       <div class="bismuth-grow"/>
-      <a href="https://github.com/PickleOnAString/BismuthRelease/releases/download/BismuthPaper/BismuthPaper.0.1.dmg">
+      <a href="https://github.com/PickleOnAString/BismuthRelease/releases/latest/download/Bismuth.Paper.dmg">
+        <button class="bismuth-button">Download</button>
+      </a>
+    </div>
+    <div class="paddless container" id="bismuth-icon">
+      <h2>Bismuth Icon latest version</h2>
+      <div class="bismuth-grow"/>
+      <a href="https://github.com/PickleOnAString/BismuthRelease/releases/latest/download/Bismuth.Icon.dmg">
         <button class="bismuth-button">Download</button>
       </a>
     </div>
